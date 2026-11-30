@@ -24,7 +24,7 @@ export function SectionPage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.2 }}
       >
-        <span className="eyebrow">CONFIGURAÇÃO DO GH BOT</span>
+        <span className="eyebrow">CONFIGURAÇÃO DO Vectora Bot</span>
         <h1>{title}</h1>
         <p>
           {descriptions[section] ??

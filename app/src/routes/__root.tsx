@@ -17,15 +17,15 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Configure seu Vectora GH Bot: conecte repositórios GitHub, provedores de IA e políticas de automação na sua própria instalação.",
+          "Configure seu Vectora Bot: conecte repositórios GitHub, provedores de IA e políticas de automação na sua própria instalação.",
       },
       { name: "robots", content: "noindex, nofollow" },
-      { name: "application-name", content: "Vectora GH Bot" },
+      { name: "application-name", content: "Vectora Bot" },
       { name: "theme-color", content: "#101317" },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "pt_BR" },
-      { property: "og:site_name", content: "Vectora GH Bot" },
-      { property: "og:title", content: "Vectora GH Bot" },
+      { property: "og:site_name", content: "Vectora Bot" },
+      { property: "og:title", content: "Vectora Bot" },
       {
         property: "og:description",
         content:
@@ -36,12 +36,12 @@ export const Route = createRootRoute({
         content:
           "https://raw.githubusercontent.com/vectora-company/gh-bot/main/app/public/gh-bot.png",
       },
-      { property: "og:image:alt", content: "Ícone do Vectora GH Bot" },
+      { property: "og:image:alt", content: "Ícone do Vectora Bot" },
       { property: "og:image:type", content: "image/png" },
       { property: "og:image:width", content: "512" },
       { property: "og:image:height", content: "512" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Vectora GH Bot" },
+      { name: "twitter:title", content: "Vectora Bot" },
       {
         name: "twitter:description",
         content: "Automação agêntica para GitHub na sua própria instalação.",
@@ -51,7 +51,7 @@ export const Route = createRootRoute({
         content:
           "https://raw.githubusercontent.com/vectora-company/gh-bot/main/app/public/gh-bot.png",
       },
-      { name: "twitter:image:alt", content: "Ícone do Vectora GH Bot" },
+      { name: "twitter:image:alt", content: "Ícone do Vectora Bot" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/gh-bot.svg" },
@@ -68,7 +68,7 @@ export const Route = createRootRoute({
         href: "/apple-touch-icon.png",
       },
     ],
-    title: "Vectora GH Bot",
+    title: "Vectora Bot",
   }),
   component: RootDocument,
 });

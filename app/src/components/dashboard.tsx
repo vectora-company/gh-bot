@@ -39,11 +39,11 @@ export function App() {
             V
           </button>
           <span>
-            Vectora <b>GH Bot</b>
+            <b>Vectora Bot</b>
           </span>
         </div>
         <div className="instance">
-          <span className="status-dot" /> Instalação GH Bot{" "}
+          <span className="status-dot" /> Instalação Vectora Bot{" "}
           <small>bootstrap</small>
         </div>
         <nav aria-label="Configurações">
@@ -86,7 +86,7 @@ export function App() {
             <span className="eyebrow">
               PRODUTO INDEPENDENTE · VECTORa ENGINE
             </span>
-            <h1>Configure seu GH Bot</h1>
+            <h1>Configure seu Vectora Bot</h1>
           </div>
           <button className="user-button" disabled>
             Entrar com Vectora Services <span>↗</span>
@@ -103,9 +103,9 @@ export function App() {
             <p className="eyebrow">UM PRODUTO, DUAS FORMAS DE OPERAR</p>
             <h2>Automação agêntica para seus repositórios GitHub.</h2>
             <p>
-              O GH Bot consome a Vectora Engine sem depender do app desktop.
+              O Vectora Bot consome a Vectora Engine sem depender do app desktop.
               Escolha entre a operação hosted pela Vectora ou hospedar sua
-              própria instância; a configuração fica no GH Bot.
+              própria instância; a configuração fica no Vectora Bot.
             </p>
           </div>
         </motion.section>
@@ -183,7 +183,7 @@ export function App() {
               <span className="tag">GITHUB</span>
               <h3>Conectar pelo review-action</h3>
               <p>
-                Configure endpoint e token próprio do GH Bot no workflow para
+                Configure endpoint e token próprio do Vectora Bot no workflow para
                 chamar a instância hospedada ou seu endpoint self-hosted.
               </p>
               <button disabled>
@@ -248,7 +248,7 @@ export function App() {
           </div>
         </section>
         <footer>
-          Vectora GH Bot · Open source sob AGPL-3.0 ·{" "}
+          Vectora Bot · Open source sob AGPL-3.0 ·{" "}
           <a href="https://github.com/vectora-company/gh-bot">
             vectora-company/gh-bot
           </a>

@@ -53,7 +53,7 @@ const serverEntry = fileURLToPath(
 );
 
 function help() {
-  console.log(`Vectora GH Bot — execução local por Node.js ou Bun
+  console.log(`Vectora Bot — execução local por Node.js ou Bun
 
 Uso:
   gh-bot                          abre o menu interativo
@@ -160,7 +160,7 @@ async function editConfig() {
   let current = await loadAppConfig();
   while (true) {
     const section = await select<ConfigSection | "done">({
-      message: "Qual parte do GH Bot deseja configurar?",
+      message: "Qual parte do Vectora Bot deseja configurar?",
       choices: [
         ...sections.map(([value, name]) => ({ value, name })),
         { value: "done", name: "Salvar e voltar" },
@@ -391,11 +391,11 @@ async function runServer(mode: "dashboard" | "background") {
     },
   });
   if (mode === "dashboard") {
-    console.log(`GH Bot ativo em http://${config.host}:${config.port}`);
+    console.log(`Vectora Bot ativo em http://${config.host}:${config.port}`);
     await openDashboard();
   } else {
     console.log(
-      `GH Bot ativo em segundo plano em http://${config.host}:${config.port}`,
+      `Vectora Bot ativo em segundo plano em http://${config.host}:${config.port}`,
     );
   }
   await new Promise<void>((resolveServer, rejectServer) => {
@@ -452,15 +452,15 @@ async function backgroundStatus() {
   try {
     const pid = await readPid();
     if (await isRunning(pid))
-      console.log(`GH Bot em segundo plano está ativo (PID ${pid}).`);
+      console.log(`Vectora Bot em segundo plano está ativo (PID ${pid}).`);
     else {
       await rm(config.pidFile, { force: true });
       console.log(
-        "GH Bot em segundo plano está parado (arquivo PID antigo removido).",
+        "Vectora Bot em segundo plano está parado (arquivo PID antigo removido).",
       );
     }
   } catch (error) {
-    if (isMissing(error)) console.log("GH Bot em segundo plano está parado.");
+    if (isMissing(error)) console.log("Vectora Bot em segundo plano está parado.");
     else throw error;
   }
 }
@@ -488,7 +488,7 @@ async function startBackground() {
   });
   child.unref();
   await log.close();
-  console.log(`GH Bot iniciando em segundo plano; logs: ${config.logFile}`);
+  console.log(`Vectora Bot iniciando em segundo plano; logs: ${config.logFile}`);
 }
 
 async function stopBackground() {
@@ -500,10 +500,10 @@ async function stopBackground() {
       return;
     }
     process.kill(pid, "SIGTERM");
-    console.log(`Sinal de encerramento enviado ao GH Bot (PID ${pid}).`);
+    console.log(`Sinal de encerramento enviado ao Vectora Bot (PID ${pid}).`);
   } catch (error) {
     if (isMissing(error))
-      console.log("GH Bot em segundo plano não está ativo.");
+      console.log("Vectora Bot em segundo plano não está ativo.");
     else throw error;
   }
 }
@@ -511,7 +511,7 @@ async function stopBackground() {
 async function interactiveMenu() {
   while (true) {
     const action = await select({
-      message: "GH Bot — o que deseja fazer?",
+      message: "Vectora Bot — o que deseja fazer?",
       choices: [
         { value: "configure", name: "Configurar bot pela CLI" },
         { value: "login", name: "Entrar com Vectora Services" },

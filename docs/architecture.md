@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart LR
-  Operator[Operador] --> UI[Web UI do GH Bot]
+  Operator[Operador] --> UI[Web UI do Vectora Bot]
   Operator --> CLI[CLI npm]
   UI --> App[TanStack Start · Nitro · Node.js / Bun]
   CLI --> App
@@ -45,12 +45,12 @@ flowchart LR
    endpoint público configurado, autenticando com token/segredo. Um reverse
    proxy configurado pelo operador pode terminar TLS e encaminhar o request;
    Services não processa esse payload.
-2. GH Bot valida a autenticação, instalação, repositório, evento, entrega e
+2. Vectora Bot valida a autenticação, instalação, repositório, evento, entrega e
    política local; verifica idempotency key antes de agendar.
-3. GH Bot constrói um contexto tipado e limitado e pede uma execução à Engine.
+3. Vectora Bot constrói um contexto tipado e limitado e pede uma execução à Engine.
 4. Engine usa provider/modelo/Decision Models configurados e os adapters de
    storage necessários.
-5. GH Bot valida a saída, cria review/comentário pelo escopo da instalação,
+5. Vectora Bot valida a saída, cria review/comentário pelo escopo da instalação,
    registra estado e correlaciona IDs de GitHub, job e run.
 
 ## API HTTP

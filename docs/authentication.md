@@ -4,7 +4,7 @@
 
 1. O operador cria uma conta Vectora gratuita e obtém seu Vectora token no
    dashboard da Company.
-2. Na UI/CLI do GH Bot, informa o token. O GH Bot o envia ao Vectora Services
+2. Na UI/CLI do Vectora Bot, informa o token. O Vectora Bot o envia ao Vectora Services
    por TLS para login e validação da identidade.
 3. Services devolve identidade/resultado de sessão conforme contrato
    versionado; o Bot guarda a credencial de forma segura e apresenta expiração,
@@ -21,13 +21,13 @@ CLI e sessão local HttpOnly/SameSite no navegador.
 ## Contas GitHub
 
 Depois da identidade Vectora, o usuário configura uma ou mais contas/instalações
-GitHub no próprio GH Bot, usando o mecanismo de credenciais definido pelo modo
+GitHub no próprio Vectora Bot, usando o mecanismo de credenciais definido pelo modo
 de operação. Services pode oferecer login/consentimento ou recursos
 explicitamente contratados, mas não é proxy das chamadas ao GitHub. A UI mostra
 owner, repositórios, permissões concedidas, validade e estado.
 
 OAuth de usuário e instalação de GitHub App têm semânticas diferentes. O produto
-deve preferir GitHub App ou credenciais curtas e restritas. Segredos do GH Bot
+deve preferir GitHub App ou credenciais curtas e restritas. Segredos do Vectora Bot
 para autenticar chamadas da `review-action` devem ser emitidos localmente no
 self-hosted ou pelo fluxo do produto hospedado, ter escopo/revogação e não ser
 confundidos com o Vectora token. Um PAT amplo não é substituto silencioso.

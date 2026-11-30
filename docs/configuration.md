@@ -23,7 +23,7 @@ diretos para impedir que sejam exportados acidentalmente.
 
 ## Providers e modelos
 
-O operador configura seus próprios providers dentro do GH Bot. A configuração
+O operador configura seus próprios providers dentro do Vectora Bot. A configuração
 deve indicar provider, endpoint quando aplicável, secret reference, capacidade
 necessária e modelo selecionado por tarefa (por exemplo, review, triage ou
 resposta a comentário). Disponibilidade é verificada pelo adapter da Engine;
@@ -51,7 +51,7 @@ misto/local/remoto são válidos quando a Engine os suporta.
 | Vetorial/RAG                       | LanceDB local ou Qdrant remoto                                |
 | KV/cache/streams                   | NATS local, Redis remoto ou capacidades definidas pela Engine |
 
-O GH Bot não codifica adapters de storage diretamente. O inventário exato,
+O Vectora Bot não codifica adapters de storage diretamente. O inventário exato,
 semânticas e limitações ficam no contrato da Engine. É permitido rodar
 SQLite+LanceDB+NATS local e PostgreSQL+Qdrant+Redis remoto, ou combinações
 suportadas. Não apresentar backend como disponível antes do health check real.

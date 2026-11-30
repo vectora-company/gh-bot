@@ -7,7 +7,7 @@ workflow do GitHub. Cada instalação informa o endpoint público e um token ou
 segredo específico do Bot. A Action envia o evento/contexto necessário ao
 diretamente ao endpoint; um reverse proxy operado pelo usuário pode encaminhá-lo
 ao processo self-hosted.
-Para o GH Bot hospedado, endpoint e origin são operados pela Vectora Ltda; no
+Para o Vectora Bot hospedado, endpoint e origin são operados pela Vectora Ltda; no
 self-hosted, o origin é a VPS/cluster do usuário. A API de aplicação do
 Services não processa nem faz proxy de cada request.
 

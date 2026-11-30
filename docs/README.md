@@ -1,4 +1,4 @@
-# Documentação do Vectora GH Bot
+# Documentação do Vectora Bot
 
 - [Produto e escopo](product.md)
 - [Arquitetura](architecture.md)

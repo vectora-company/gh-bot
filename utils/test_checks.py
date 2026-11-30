@@ -12,7 +12,7 @@ class PullRequestMetadataTests(unittest.TestCase):
         with patch.dict(
             os.environ,
             {
-                "PR_TITLE": "feat: inicia o GH Bot independente",
+                "PR_TITLE": "feat: inicia o Vectora Bot independente",
                 "PR_BODY": "## Resumo\nInicializa o produto.",
             },
         ):

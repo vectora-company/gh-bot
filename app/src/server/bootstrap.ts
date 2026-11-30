@@ -4,7 +4,7 @@ import { getEngineRuntimeStatus } from "./engine.js";
 export async function getBootstrapStatus() {
   const config = readConfig();
   return {
-    product: "Vectora GH Bot",
+    product: "Vectora Bot",
     servicesUrl: config.servicesUrl,
     engine: await getEngineRuntimeStatus(),
     setupRequired: true,

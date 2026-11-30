@@ -1,6 +1,6 @@
 # Contribuindo
 
-Vectora GH Bot é um produto independente em TypeScript, operado pela Vectora
+Vectora Bot é um produto independente em TypeScript, operado pela Vectora
 como serviço pago ou pelo usuário como self-hosted. Consome a Vectora Engine e
 usa o Vectora Services principalmente para login/identidade e entitlement. A
 review-action chama o endpoint do Bot; o backend Services não é proxy do job.
@@ -13,7 +13,7 @@ review-action chama o endpoint do Bot; o backend Services não é proxy do job.
 - Python 3.10 ou superior, SCons e pre-commit.
 - Clones irmãos de `gh-bot` e `engine` no workspace de desenvolvimento.
 - `scons install` instala as dependências do binding TypeScript local da Engine
-  e do app GH Bot, sem compilar o addon nativo.
+  e do app Vectora Bot, sem compilar o addon nativo.
 - `scons build` compila o núcleo Rust e o binding local, depois o app e a CLI.
 - `pnpm dev` sobe o serviço e o painel Vite.
 - `scons frontend` compila somente o painel e não instala dependências.
@@ -25,7 +25,7 @@ review-action chama o endpoint do Bot; o backend Services não é proxy do job.
 
 - A Engine Rust é a fonte da lógica genérica de IA. Não implemente um loop de
   agente, cliente de provider ou adapter de storage paralelo em TypeScript.
-- O GH Bot mantém as regras próprias de GitHub: validar eventos, deduplicar
+- O Vectora Bot mantém as regras próprias de GitHub: validar eventos, deduplicar
   entregas, aplicar configurações do operador e publicar resultados.
 - O Services é acessado por um cliente tipado para login e capacidades
   explicitamente contratadas. Não roteie por ele cada evento GitHub, execução da
@@ -33,7 +33,7 @@ review-action chama o endpoint do Bot; o backend Services não é proxy do job.
   conta/entitlement no navegador.
 - Preserve os dois modos de operação. O hosted é operado pela Vectora e depende
   da assinatura; o self-hosted roda na infraestrutura do usuário. Ambos usam a
-  UI/CLI do GH Bot e a mesma Engine.
+  UI/CLI do Vectora Bot e a mesma Engine.
 - Para a `review-action`, mantenha explícito o contrato de endpoint público,
   credencial do Bot e reverse proxy opcional operado pelo usuário. Não confunda esse
   segredo com o Vectora token.
@@ -54,7 +54,7 @@ scons tests
 scons ci
 ```
 
-O checkout local da Engine é parte do ambiente de desenvolvimento: GH Bot
+O checkout local da Engine é parte do ambiente de desenvolvimento: Vectora Bot
 consome `../engine/bindings/typescript` por link local. Não publique nem instale
 uma versão do npm para desenvolver a integração. Mudanças necessárias no
 contrato devem ser implementadas e verificadas nos dois repositórios em conjunto.
