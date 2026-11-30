@@ -1,1 +1,1 @@
-"""Repository tooling for the Vectora GH Bot."""
+"""Repository tooling for the Vectora Bot."""

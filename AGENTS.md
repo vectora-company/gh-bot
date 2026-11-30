@@ -1,6 +1,6 @@
-# Instruções para agentes: Vectora GH Bot
+# Instruções para agentes: Vectora Bot
 
-Este é o repositório do produto independente Vectora GH Bot, disponível como
+Este é o repositório do produto independente Vectora Bot, disponível como
 serviço hospedado pago pela Vectora Ltda ou como instalação self-hosted do
 usuário. A raiz do checkout é a fonte de configuração do produto. O app
 TypeScript consome a Vectora Engine pelo pacote npm e usa o Vectora Services
@@ -10,18 +10,18 @@ Company era o painel e o Vectora App servia como host do modo self-hosted.
 
 ## Fronteiras
 
-- **Vectora GH Bot:** configuração local, CLI, interface web, integração GitHub,
+- **Vectora Bot:** configuração local, CLI, interface web, integração GitHub,
   validação de eventos, idempotência de jobs e publicação de resultados.
 - **Vectora Engine:** runtime, chamadas a modelos, Decision Models e storage
   reutilizável. Não duplicar essas capacidades em TypeScript. Durante o
-  desenvolvimento conjunto, o GH Bot deve consumir o binding Rust do checkout
+  desenvolvimento conjunto, o Vectora Bot deve consumir o binding Rust do checkout
   local `../engine`; publicação npm não é pré-requisito para desenvolver nem
   integrar os projetos.
 - **Vectora Services:** login/autenticação pelo Vectora token e APIs
   compartilhadas explicitamente contratadas. Não encaminhar cada chamada de
   GitHub, provider, Engine ou storage pelo Services.
 - **Vectora Company:** dashboard de conta e emissão/acesso ao Vectora token. Não é o
-  frontend administrativo do GH Bot.
+  frontend administrativo do Vectora Bot.
 - **Runtime do produto:** TanStack Start com Nitro em processo Node.js 22+ ou
   Bun para desktop/VPS;
   não adicionar target serverless.

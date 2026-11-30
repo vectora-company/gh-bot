@@ -1,7 +1,7 @@
 # Referências de produto
 
 Estas referências ajudam a avaliar padrões de operação e interface. Não são
-contratos a copiar nem definem o escopo do GH Bot.
+contratos a copiar nem definem o escopo do Vectora Bot.
 
 | Projeto/documentação                                                                                                                                      | O que observar                                                                                                                    |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |

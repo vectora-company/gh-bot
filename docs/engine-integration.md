@@ -1,6 +1,6 @@
 # Integração com Vectora Engine
 
-O GH Bot é consumidor TypeScript da Engine. O backend Python do Vectora App usa
+O Vectora Bot é consumidor TypeScript da Engine. O backend Python do Vectora App usa
 a binding Python; os dois chegam à mesma implementação Rust. O Bot não chama
 uma cópia TypeScript do runtime.
 
@@ -16,18 +16,18 @@ uma cópia TypeScript do runtime.
 
 ## Desenvolvimento conjunto
 
-Durante o desenvolvimento, o GH Bot consome `../engine/bindings/typescript`
+Durante o desenvolvimento, o Vectora Bot consome `../engine/bindings/typescript`
 diretamente como dependência local `link:`. Não é necessário publicar nem
 versionar um pacote npm para desenvolver ou testar os dois projetos juntos.
 
-`scons install` instala as dependências do binding local e do GH Bot, sem
+`scons install` instala as dependências do binding local e do Vectora Bot, sem
 compilar o addon nativo. `scons build` compila a Engine Rust e sua binding
 TypeScript antes da aplicação e da CLI. O diretório irmão `../engine` deve
 estar disponível no checkout de desenvolvimento. A integração é validada
 contra o código Engine presente nesse diretório, incluindo alterações ainda
 não publicadas.
 
-O GH Bot deve exercitar primeiro as capabilities que já têm contratos e
+O Vectora Bot deve exercitar primeiro as capabilities que já têm contratos e
 bindings reais. Se uma capability necessária estiver faltando, ela é
 implementada na Engine e ligada ao fluxo do Bot na mesma stack de trabalho;
 não se cria um runtime substituto em TypeScript nem se bloqueia o trabalho

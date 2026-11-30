@@ -1,8 +1,8 @@
-# Vectora GH Bot
+# Vectora Bot
 
-![GH Bot](assets/branding/gh-bot-banner.png)
+![Vectora Bot](assets/branding/gh-bot-banner.png)
 
-O Vectora GH Bot é um produto independente para automatizar trabalho em
+O Vectora Bot é um produto independente para automatizar trabalho em
 repositórios GitHub. Ele consome a Vectora Engine e pode ser usado de duas
 formas: hospedado e operado pela Vectora Ltda como benefício de assinatura, ou
 self-hosted pelo próprio usuário em desktop, VPS ou cluster. No modo self-hosted, o
@@ -15,13 +15,12 @@ React, Vite, TanStack Router e Query, Zustand e Motion. Rotas de servidor e
 server functions do próprio TanStack atendem a UI e integram Services e Engine;
 não há servidor HTTP separado. A lógica reutilizável
 de IA pertence à [Vectora Engine](https://github.com/vectora-company/engine), cuja
-API Rust é consumida pelo binding TypeScript. Durante o desenvolvimento, o GH
-Bot aponta diretamente para o checkout local da Engine; publicar uma versão npm
+API Rust é consumida pelo binding TypeScript. Durante o desenvolvimento, o Vectora Bot aponta diretamente para o checkout local da Engine; publicar uma versão npm
 não é necessário para avançar ou testar a integração. A Company não é
 o painel de configuração do Bot: ela fornece conta e acesso ao Vectora token
 usado para login no Services. O dashboard pode apresentar a opção hospedada e
 o status da assinatura, mas a configuração operacional do Bot pertence ao
-próprio produto GH Bot.
+próprio produto Vectora Bot.
 
 ## Formas de uso
 
@@ -82,7 +81,7 @@ ou adapte-o ao seu cluster Kubernetes. SQLite é o default local do bootstrap;
 instâncias com múltiplas réplicas devem escolher storage remoto compatível e
 configurar a estratégia de locking antes de escalar.
 
-## O que configura no GH Bot
+## O que configura no Vectora Bot
 
 - Providers, credenciais, modelos por tarefa e rotas de fallback.
 - Decision Models e critérios de seleção/avaliação.
@@ -117,7 +116,7 @@ fronteiras com Services e Engine.
 Mantenha os repositórios `gh-bot` e `engine` como diretórios irmãos. O pacote
 `@vectora/engine` no `package.json` é uma dependência `link:` para
 `../engine/bindings/typescript`; mudanças locais de Rust e do binding ficam
-imediatamente disponíveis ao GH Bot depois de compilar o addon.
+imediatamente disponíveis ao Vectora Bot depois de compilar o addon.
 
 ```bash
 scons install       # instala dependências dos dois checkouts
@@ -157,6 +156,6 @@ scons tests
 
 ## Governança
 
-O Vectora GH Bot é open source sob GNU AGPL-3.0. A organização oficial é
+O Vectora Bot é open source sob GNU AGPL-3.0. A organização oficial é
 [vectora-company](https://github.com/vectora-company) e o fundador e principal
 mantenedor é [brunosrz](https://github.com/brunosrz/).

@@ -1,6 +1,6 @@
 # Segurança
 
-O GH Bot processa conteúdo de repositórios, eventos GitHub e saídas de modelos.
+O Vectora Bot processa conteúdo de repositórios, eventos GitHub e saídas de modelos.
 Essas entradas são não confiáveis. A instalação roda com as permissões que o
 operador concede e deve limitar cada integração a uma instalação/repositório.
 

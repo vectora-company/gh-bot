@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600" role="img" aria-labelledby="title desc">
-  <title id="title">GH Bot</title>
+  <title id="title">Vectora Bot</title>
   <desc id="desc">Github Automation: Your code review and workflow bot.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101727"/><stop offset="1" stop-color="#080d18"/></linearGradient>
@@ -32,7 +32,7 @@
   <path d="M700 150v300" stroke="#d6e0ee" stroke-opacity=".12" stroke-width="2"/>
   <circle cx="700" cy="300" r="5" fill="#bd55f2"/>
   <text x="800" y="222" fill="#e1a5ff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="25" font-weight="700" letter-spacing="5">GITHUB AUTOMATION</text>
-  <text x="792" y="342" fill="#f4f7fb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="92" font-weight="750" letter-spacing="-3">GH Bot</text>
+  <text x="792" y="342" fill="#f4f7fb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="92" font-weight="750" letter-spacing="-3">Vectora Bot</text>
   <rect x="800" y="383" width="280" height="3" rx="1.5" fill="url(#rule)"/>
   <text x="800" y="438" fill="#b7c2d2" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="29" font-weight="400">Your code review and workflow bot.</text>
   <text x="800" y="520" fill="#75849a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="2">OPEN SOURCE  ·  BUILT FOR YOUR WORKFLOWS</text>

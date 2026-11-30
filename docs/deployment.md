@@ -1,6 +1,6 @@
 # Hospedagem, Docker e Kubernetes
 
-O GH Bot é um app TanStack Start servido pelo Nitro como processo de longa
+O Vectora Bot é um app TanStack Start servido pelo Nitro como processo de longa
 duração para desktop ou servidor. O runtime suportado é Node.js 22+ ou Bun; não há alvo de deploy serverless. No desktop,
 o padrão escuta somente em `127.0.0.1`. Para VPS, configure o bind externo e
 termine TLS em um reverse proxy administrado pelo operador (por exemplo Caddy,
@@ -18,7 +18,7 @@ Action. O Vectora token não é segredo de webhook.
 
 ## Serviço hospedado pela Vectora
 
-A Vectora Ltda opera uma modalidade paga do GH Bot em infraestrutura própria.
+A Vectora Ltda opera uma modalidade paga do Vectora Bot em infraestrutura própria.
 Ela é independente da instalação self-hosted do usuário; assinatura, limites,
 isolamento de tenants, retenção e disponibilidade precisam ser definidos e
 aplicados no produto hospedado. A Company pode iniciar a assinatura/conta, e o
@@ -27,9 +27,9 @@ diretamente pela `review-action`, sem proxy de execução pelo Services.
 
 ## Self-hosted
 
-O operador instala e mantém o GH Bot em sua VPS/cluster e paga sua própria
+O operador instala e mantém o Vectora Bot em sua VPS/cluster e paga sua própria
 infraestrutura. O setup mostra a URL pública que deve ser configurada na
-`vectora-review-action`, junto com um segredo/token gerado pelo próprio GH Bot.
+`vectora-review-action`, junto com um segredo/token gerado pelo próprio Vectora Bot.
 O GitHub Action chama esse endpoint diretamente. Login Services é para
 identidade e recursos contratados, não requisito para chamadas locais da Engine.
 

@@ -1,4 +1,4 @@
-"""Cross-platform SCons tasks for the single Vectora GH Bot application."""
+"""Cross-platform SCons tasks for the single Vectora Bot application."""
 
 from __future__ import annotations
 
@@ -96,7 +96,7 @@ def _clean(target, source, env):
 
 def _help(target, source, env):
     print(
-        """Vectora GH Bot — alvos SCons (rodar da raiz do repositório)
+        """Vectora Bot — alvos SCons (rodar da raiz do repositório)
 
 Setup
   scons install    instala dependências Node do app e da Engine local

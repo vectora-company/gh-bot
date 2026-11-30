@@ -1,10 +1,10 @@
 # Roadmap do bootstrap
 
-Este é um bootstrap e um ambiente controlado para validar o GH Bot e a Engine
+Este é um bootstrap e um ambiente controlado para validar o Vectora Bot e a Engine
 em conjunto. A ordem é vertical e orientada a experimentos: cada fatia deve
 exercitar um caminho real de ponta a ponta e registrar falhas reproduzíveis.
 
-1. **Loop local Engine–GH Bot:** manter os checkouts irmãos; instalar e compilar
+1. **Loop local Engine–Vectora Bot:** manter os checkouts irmãos; instalar e compilar
    a Engine Rust e seu binding TypeScript diretamente do checkout. Não exigir
    pacote npm publicado ou versões coordenadas durante desenvolvimento.
 2. **Experimentos de runtime:** conectar configurações locais de provider e
@@ -28,11 +28,11 @@ exercitar um caminho real de ponta a ponta e registrar falhas reproduzíveis.
 
 As etapas 1–5 podem avançar simultaneamente entre os repositórios. Uma
 capacidade ausente no binding é trabalho de desenvolvimento, não bloqueio para
-o GH Bot: implementar o contrato na Engine Rust, expô-lo pelo binding e validar
-imediatamente pelo consumidor GH Bot. Publicar pacotes fica para distribuição,
+o Vectora Bot: implementar o contrato na Engine Rust, expô-lo pelo binding e validar
+imediatamente pelo consumidor Vectora Bot. Publicar pacotes fica para distribuição,
 nunca é pré-requisito para esse ciclo.
 
 Login por Services, self-hosted com recursos próprios e plano hosted pago
 operado pela Vectora são princípios de produto. O modelo exato de
-contas/credenciais GitHub continua configurável pelo GH Bot; Services não deve
+contas/credenciais GitHub continua configurável pelo Vectora Bot; Services não deve
 ser tratado como broker universal.

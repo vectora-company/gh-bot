@@ -1,6 +1,6 @@
 # Comportamento do Bot
 
-O operador define o que o GH Bot faz quando recebe eventos GitHub. A primeira
+O operador define o que o Vectora Bot faz quando recebe eventos GitHub. A primeira
 experiência deve ser conservadora, explícita e reversível.
 
 ## Áreas de configuração
