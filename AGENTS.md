@@ -6,7 +6,7 @@ usuário. A raiz do checkout é a fonte de configuração do produto. O app
 TypeScript consome a Vectora Engine pelo pacote npm e usa o Vectora Services
 principalmente para login/identidade e entitlement hospedado. Não trate as issues antigas do Services ou da Company
 como especificação deste produto: elas descrevem o fluxo anterior, no qual a
-Company era o painel e o Vectora App servia como host do modo self-hosted.
+Company era o painel e o app Vectora servia como host do modo self-hosted.
 
 ## Fronteiras
 

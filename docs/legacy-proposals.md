@@ -29,5 +29,5 @@ Vectora Bot. Este resumo registra a diferença identificada no bootstrap.
 O novo contrato e as decisões descritas em `product.md`, `services-integration.md`
 e `engine-integration.md` são a base de implementação. Nenhuma issue foi editada
 como parte deste bootstrap. A compatibilidade do antigo `vectora-review-action`
-deve ser planejada separadamente, sem transformar o desktop Vectora em requisito
+deve ser planejada separadamente, sem transformar o app Vectora em requisito
 para o novo serviço.

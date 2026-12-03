@@ -55,7 +55,7 @@ drivers de LLM ou backends de storage.
 ## Fora do escopo
 
 - Painel de configuração hospedado na Company.
-- Dependência do processo desktop do Vectora para executar o Bot.
+- Dependência do processo desktop da Vectora para executar o Bot.
 - Tornar Services ou um provider hospedado requisito para usar a Engine local.
 - Exigir VPS do usuário no modo hospedado; esse modo é operado pela Vectora e
   depende de assinatura.
