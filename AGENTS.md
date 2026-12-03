@@ -20,7 +20,7 @@ Company era o painel e o app Vectora servia como host do modo self-hosted.
 - **Vectora Services:** login/autenticação pelo Vectora token e APIs
   compartilhadas explicitamente contratadas. Não encaminhar cada chamada de
   GitHub, provider, Engine ou storage pelo Services.
-- **Vectora Company:** dashboard de conta e emissão/acesso ao Vectora token. Não é o
+- **Vectora Company:** dashboard de conta e emissão/acesso ao token da Vectora. Não é o
   frontend administrativo do Vectora Bot.
 - **Runtime do produto:** TanStack Start com Nitro em processo Node.js 22+ ou
   Bun para desktop/VPS;
